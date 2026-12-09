@@ -5,7 +5,7 @@ import requests
 
 def get_json_from_url(url_str):
     """Return json from infinity site."""
-    req_headers = {"Origin": "https://infinitytheuniverse.com"}
+    req_headers = {"Origin": "https://infinityuniverse.com"}
     get_response = requests.get(url_str, headers=req_headers)
     print("{} response code: {}".format(url_str, get_response.status_code))
     return get_response.json()
